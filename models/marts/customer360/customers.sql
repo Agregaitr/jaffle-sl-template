@@ -1,3 +1,4 @@
+-- touched on purpose (probe #1178) so CI builds it and its tests
 with
 
 customers as (
